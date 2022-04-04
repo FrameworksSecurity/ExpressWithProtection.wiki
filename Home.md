@@ -1,6 +1,6 @@
 Welcome to the ExpressWithProtection wiki!
 
-This repository shows some of the most common hacking techniques. This project was developed in Typescript - Framework ExpressJS. 
+This repository shows some of the most common hacking techniques and how to protect against them. This project was developed in Typescript - Framework ExpressJS. 
 
 These are the hacking techniques applied:
 
