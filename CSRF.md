@@ -87,11 +87,11 @@ After installing all necessary packages (csurf, Cookie-parser), we import cookie
 
 <a href="https://ibb.co/fM7GJMy"><img src="https://i.ibb.co/NxznRxJ/expressprotection2.png" alt="expressprotection2" border="0"></a>
 
-Next, we imported csurf, activated the cookie in the project's routes, and passed it to the ones we want to protect ("posts" and "/posts/save").
+Next, we imported csurf, activated the cookie in the project's routes(index.ts), and passed it to the ones we want to protect ("posts" and "/posts/save").
 
 <a href="https://ibb.co/hX5qbYC"><img src="https://i.ibb.co/q0GZKJx/expressprotection3.png" alt="expressprotection3" border="0"></a>
 
-In PostController we are using csrfToken() to create an access token to add information to this project in this user' session.
+In PostController we are using csrfToken() to create an access token to add information to this project in this user's session.
 
 <a href="https://ibb.co/XtZNXmf"><img src="https://i.ibb.co/w4N3yDZ/expressprotection4.png" alt="expressprotection4" border="0"></a>
 
