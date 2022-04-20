@@ -77,19 +77,25 @@ _2c. Click on "**posts.**"_
 
 **_With this project, you avoided that unknown or unauthorized programs could make a POST petition to the application._**
 
-## CSRF Vulnerability 
+## Applied Code to Protection
 
 ExpressJS doesn't use to come with automatical protection against CSRF attacks but offers libraries for protection like [csurf](https://www.npmjs.com/package/csurf).
 
+<a href="https://ibb.co/CvLvfYJ"><img src="https://i.ibb.co/P4k4dPT/expressprotection1.png" alt="expressprotection1" border="0"></a>
 
-After installing all necessary packages (csurf, Cookie-parser), we import cookie-parser to the app.ts
+After installing all necessary packages (csurf, Cookie-parser), we import cookie-parser to the app.ts.
 
+<a href="https://ibb.co/fM7GJMy"><img src="https://i.ibb.co/NxznRxJ/expressprotection2.png" alt="expressprotection2" border="0"></a>
 
-Next, we imported csurf, activate the cookie in the project's routes, and pass to the ones we want to protect ("posts" and "/posts/save").
+Next, we imported csurf, activated the cookie in the project's routes, and passed it to the ones we want to protect ("posts" and "/posts/save").
 
+<a href="https://ibb.co/hX5qbYC"><img src="https://i.ibb.co/q0GZKJx/expressprotection3.png" alt="expressprotection3" border="0"></a>
 
-In PostController we are using csrfToken() to create an access token to add information to this project
+In PostController we are using csrfToken() to create an access token to add information to this project in this user' session.
 
+<a href="https://ibb.co/XtZNXmf"><img src="https://i.ibb.co/w4N3yDZ/expressprotection4.png" alt="expressprotection4" border="0"></a>
 
-Finally, we sent the token to the view to validate
+Finally, we sent the token to the view to validate if the Token exists and is valid.
+
+<a href="https://ibb.co/b6Z6ycz"><img src="https://i.ibb.co/Prnrbqw/expressprotection5.png" alt="expressprotection5" border="0"></a>
 
