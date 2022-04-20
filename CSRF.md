@@ -79,7 +79,7 @@ _2c. Click on "**posts.**"_
 
 ## Applied Code to Protection
 
-ExpressJS doesn't use to come with automatical protection against CSRF attacks but offers libraries for protection like [csurf](https://www.npmjs.com/package/csurf).
+ExpressJS doesn't use to come with automatical protection against CSRF attacks but offers libraries for that like [csurf](https://www.npmjs.com/package/csurf).
 
 <a href="https://ibb.co/CvLvfYJ"><img src="https://i.ibb.co/P4k4dPT/expressprotection1.png" alt="expressprotection1" border="0"></a>
 
