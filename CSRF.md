@@ -78,3 +78,18 @@ _2c. Click on "**posts.**"_
 **_With this project, you avoided that unknown or unauthorized programs could make a POST petition to the application._**
 
 ## CSRF Vulnerability 
+
+ExpressJS doesn't use to come with automatical protection against CSRF attacks but offers libraries for protection like [csurf](https://www.npmjs.com/package/csurf).
+
+
+After installing all necessary packages (csurf, Cookie-parser), we import cookie-parser to the app.ts
+
+
+Next, we imported csurf, activate the cookie in the project's routes, and pass to the ones we want to protect ("posts" and "/posts/save").
+
+
+In PostController we are using csrfToken() to create an access token to add information to this project
+
+
+Finally, we sent the token to the view to validate
+
