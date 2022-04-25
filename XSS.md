@@ -46,4 +46,4 @@ _1c. Click on "**posts.**"_
 
 ExpressJS is using EJS as template engines through tags, the one we are using is "**<%=**" (Line 9 and 12) which escapes the value given to the HTML form, therefore, this web application can be protected against XSS attacks.
 
-<a href="https://ibb.co/0cdLCS0"><img src="https://i.ibb.co/475L8Gb/xssprote2.png" alt="xssprote2" border="0"></a>
+<a href="https://ibb.co/2h94fTk"><img src="https://i.ibb.co/4tqr5HV/sssdd.png" alt="sssdd" border="0"></a>
