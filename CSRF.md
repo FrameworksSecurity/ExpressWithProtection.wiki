@@ -10,7 +10,7 @@ _In this section, you will learn how to forbid any external web pages, programs,
 
 <a href="https://ibb.co/k1RWmDc"><img src="https://i.ibb.co/FVSjHY7/express1.png" alt="express1" border="0"></a>
 
-4. Write whatever you want (Post Title and Post Description fields are both required) and click on "Submit".
+4. Write whatever you want (Both post title and post description fields are both required) and click on "Submit".
 
 <a href="https://ibb.co/wSY1h0F"><img src="https://i.ibb.co/dP7y4Ww/ccc11.jpg" alt="ccc11" border="0"></a>
 
