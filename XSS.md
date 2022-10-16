@@ -12,11 +12,11 @@ _In this section, you're going to learn how to protect a post-type application f
 
 4. You'll see a simple form, write whatever you want on Title Field, and copy the following code on Description Field:
 
-`<script>alert('Hi, Lack of Security');</script>`
+`<script>alert("Hi, Lack of Security");</script>`
 
 _This script should execute a Pop-Up with the message "**Hi, Lack of Security**", which it's not going to happen because the application is protected._
 
-<a href="https://ibb.co/YfTB7jF"><img src="https://i.ibb.co/c2XhcTS/xss1.jpg" alt="xss1" border="0"></a>
+<a href="https://ibb.co/SyGT41k"><img src="https://i.ibb.co/C8Dd3Xj/XSS-Nuevo.jpg" alt="XSS-Nuevo" border="0"></a>
 
 5. Save by clicking on _"**Submit**"._
 
