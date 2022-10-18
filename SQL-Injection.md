@@ -1,4 +1,4 @@
-_In this section, you will learn how to hack a Database through a post-type application by using a malicious SQL Query._
+_In this section, you will learn how to protect a post-type application from malicious SQL Query._
 
 ## Execution
 
